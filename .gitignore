@@ -1,0 +1,21 @@
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDEs
+.vscode/
+.idea/
+
+# Local data/models (large files)
+# best.pt
+# *.mp4
+
+# OS generated files
+.DS_Store
+Thumbs.db
